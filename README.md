@@ -1,4 +1,4 @@
-# janus
+# OpenPoll
 
 A new Flutter project.
 
